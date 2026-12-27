@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "offhandgui",
+  "version": "${version}",
+  "name": "Offhand in GUI",
+  "description": "Klawisz F dziala w ekwipunku, pojemnikach i przy edycji tabliczek.",
+  "environment": "client",
+  "mixins": ["offhandgui.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
